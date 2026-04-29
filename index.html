@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barista Sheith - مدرسة الإسبريسو والقهوة المتخصصة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- VIP Badge -->
+    <div class="vip-badge">
+        <span class="vip-text">✨ VIP BARISTA SHEITH ✨</span>
+        <span>اهلا بك في أفضل موقع لتعلم فن القهوة والمشروبات</span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">☕</span>
+                <h1>Barista Sheith</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link">عنا</a></li>
+                <li><a href="#products" class="nav-link">الخلطات</a></li>
+                <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+                <li><button class="nav-link login-btn" onclick="openLoginModal()">دخول</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="stars"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="vip-crown">☕👑</div>
+            <h1 class="hero-title">مرحباً بك في Barista Sheith</h1>
+            <p class="hero-subtitle">تعلم فن تحضير القهوة والمشروبات مثل الاحترافيين</p>
+            <div class="hero-features">
+                <span class="feature">🎓 تعليم احترافي</span>
+                <span class="feature">☕ خلطات حصرية</span>
+                <span class="feature">🏆 جودة عالية</span>
+                <span class="feature">🌟 دعم متميز</span>
+            </div>
+            <button class="cta-btn vip-btn" onclick="scrollToProducts()">استكشف الخلطات</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">عن Barista Sheith</h2>
+            <div class="about-grid">
+                <div class="about-card vip-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>رسالتنا</h3>
+                    <p>تقديم أفضل تجربة تعلم لفن تحضير القهوة والمشروبات، مع التركيز على الجودة والاحترافية في كل خطوة.</p>
+                </div>
+                <div class="about-card vip-card">
+                    <div class="card-icon">🏅</div>
+                    <h3>خبرتنا</h3>
+                    <p>سنوات من الخبرة في عالم المشروبات المتخصصة، وتعليم أساليب الإسبريسو والكابتشينو والقهوة المختصة.</p>
+                </div>
+                <div class="about-card vip-card">
+                    <div class="card-icon">🌍</div>
+                    <h3>الموقع</h3>
+                    <p><strong>دهوك، كردستان، العراق</strong><br>نخدم العملاء المحليين والعالميين بأفضل الخلطات والتدريب الاحترافي.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">خلطاتنا المتخصصة</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image" style="background-color: #4a2c2a;">
+                        <span style="font-size: 80px;">☕</span>
+                    </div>
+                    <div class="product-badge">الأفضل</div>
+                    <div class="product-overlay">
+                        <button class="view-btn" onclick="showProductDetails('Espresso Premium')">اطلب الآن</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Espresso Premium</h3>
+                        <p>طريقة اختيار افضل انواع القهوة  بانواعه</p>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.9/5)</div>
+                        <div class="product-price">45,000 د.ع</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image" style="background-color: #6b4423;">
+                        <span style="font-size: 80px;">🥛</span>
+                    </div>
+                    <div class="product-badge">جديد</div>
+                    <div class="product-overlay">
+                        <button class="view-btn" onclick="showProductDetails('Cappuccino Deluxe')">اطلب الآن</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cappuccino Deluxe</h3>
+                        <p>تعلم كيفية رسم الكبتشينو و كريمة الحليب</p>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (5.0/5)</div>
+                        <div class="product-price">50,000 د.ع</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image" style="background-color: #5a3a2a;">
+                        <span style="font-size: 80px;">🍵</span>
+                    </div>
+                    <div class="product-badge">مشهور</div>
+                    <div class="product-overlay">
+                        <button class="view-btn" onclick="showProductDetails('Caramel Macchiato')">اطلب الآن</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Caramel Macchiato</h3>
+                        <p>مشروب الكراميل والإسبريسو مع لمسة حلوة متوازنة</p>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.8/5)</div>
+                        <div class="product-price">55,000 د.ع</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image" style="background-color: #472b1f;">
+                        <span style="font-size: 80px;">&#127864;</span>
+                    </div>
+                    <div class="product-badge">مميز</div>
+                    <div class="product-overlay">
+                        <button class="view-btn" onclick="showProductDetails('Mocha Bliss')">اطلب الآن</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Make the best</h3>
+                        <p> اختيار والتميز بين السيروبات واختيار الانسب والافضل</p>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.7/5)</div>
+                        <div class="product-price">52,000 د.ع</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image" style="background-color: #3a2817;">
+                        <span style="font-size: 80px;">🌶️</span>
+                    </div>
+                    <div class="product-badge">تدريب</div>
+                    <div class="product-overlay">
+                        <button class="view-btn" onclick="showProductDetails('Signature Blend')">اطلب الآن</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Signature Blend</h3>
+                        <p>خلطة حصرية من Barista Sheith مع نكهات فريدة</p>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (5.0/5)</div>
+                        <div class="product-price">60,000 د.ع</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image" style="background-color: #2d1f15;">
+                        <span style="font-size: 80px;">🎓</span>
+                    </div>
+                    <div class="product-badge">دورة</div>
+                    <div class="product-overlay">
+                        <button class="view-btn" onclick="showProductDetails('Training Course')">اطلب الآن</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>دورة تدريب كاملة</h3>
+                        <p>دورة احترافية شاملة لتعلم فن تحضير المشروبات</p>
+                        <div class="product-rating">⭐⭐⭐⭐⭐ (4.9/5)</div>
+                        <div class="product-price">500,000 د.ع</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>معلومات التواصل</h3>
+                    
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <div class="info-label">العنوان</div>
+                            <p>دهوك، كردستان، العراق</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon">📧</span>
+                        <div>
+                            <div class="info-label">البريد الإلكتروني</div>
+                            <a href="mailto:azdshers2@gmail.com">azdshers2@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon">📱</span>
+                        <div>
+                            <div class="info-label">انستكرام</div>
+                            <a href="https://instagram.com/Barista_sheith" target="_blank">@Barista_sheith</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon">⏰</span>
+                        <div>
+                            <div class="info-label">ساعات العمل</div>
+                            <p>السبت - الخميس: 8:00 صباحاً - 10:00 مساءً</p>
+                            <p>الجمعة: 2:00 مساءً - 10:00 مساءً</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="اسمك" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="الموضوع" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="رسالتك..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>عن Barista Sheith</h3>
+                    <p>متخصصون في تعليم فن تحضير القهوة والمشروبات بأساليب احترافية عالمية في دهوك، كردستان.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>الروابط السريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">عنا</a></li>
+                        <li><a href="#products">الخلطات</a></li>
+                        <li><a href="#contact">تواصل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تابعنا</h3>
+                    <div class="social-links">
+                        <a href="https://instagram.com/Barista_sheith" class="social-link" target="_blank">📷</a>
+                        <a href="https://facebook.com" class="social-link" target="_blank">👍</a>
+                        <a href="https://twitter.com" class="social-link" target="_blank">𝕏</a>
+                        <a href="https://tiktok.com" class="social-link" target="_blank">🎵</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Barista Sheith. جميع الحقوق محفوظة. | صُمم بـ ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <div class="login-container">
+                <div class="login-header">
+                    <h2>تسجيل الدخول</h2>
+                    <p>استمتع بمميزات الأعضاء الحصرية</p>
+                </div>
+                <form onsubmit="handleLogin(event)">
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                    
+                    <label>كلمة المرور</label>
+                    <input type="password" placeholder="أدخل كلمة مرورك" required>
+                    
+                    <button type="submit" class="login-submit">دخول</button>
+                </form>
+                <div class="login-footer">
+                    ليس لديك حساب؟ <a onclick="switchToSignup()">إنشاء حساب</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSignupModal()">&times;</span>
+            <div class="signup-container">
+                <div class="signup-header">
+                    <h2>إنشاء حساب جديد</h2>
+                    <p>انضم لعائلة Barista Sheith</p>
+                </div>
+                <form onsubmit="handleSignup(event)">
+                    <label>الاسم الكامل</label>
+                    <input type="text" placeholder="أدخل اسمك الكامل" required>
+                    
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                    
+                    <label>كلمة المرور</label>
+                    <input type="password" placeholder="أنشئ كلمة مرور قوية" required>
+                    
+                    <label>تأكيد كلمة المرور</label>
+                    <input type="password" placeholder="أعد إدخال كلمة المرور" required>
+                    
+                    <button type="submit" class="signup-submit">إنشاء حساب</button>
+                </form>
+                <div class="signup-footer">
+                    هل لديك حساب بالفعل؟ <a onclick="switchToLogin()">دخول</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
