@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Zone - تسويق عالمي</title>
+    <link rel="stylesheet" href="styel.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <div id="logo">Global Zone</div>
+            </div>
+            <nav>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-menu">
+                    <li><a href="#home" data-lang="home">الرئيسية</a></li>
+                    <li><a href="#about" data-lang="about">عن الشركة</a></li>
+                    <li><a href="#services" data-lang="services">الخدمات</a></li>
+                    <li><a href="#contact" data-lang="contact">التواصل</a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher">
+                <button id="lang-ar" class="active">العربية</button>
+                <button id="lang-en">English</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-lang="hero-title">مرحباً بكم في Global Zone</h1>
+                <p data-lang="hero-subtitle">شركة تسويق عالمي متخصصة في شراء البضائع الأوروبية من كردستان العراق</p>
+                <button class="cta-button" data-lang="learn-more">اعرف المزيد</button>
+            </div>
+            <div class="hero-3d">
+                <div class="cube">
+                    <div class="face front"></div>
+                    <div class="face back"></div>
+                    <div class="face right"></div>
+                    <div class="face left"></div>
+                    <div class="face top"></div>
+                    <div class="face bottom"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 data-lang="about-title">عن الشركة</h2>
+            <p data-lang="about-text">Global Zone هي شركة رائدة في مجال التسويق العالمي، متخصصة في توفير أفضل البضائع الأوروبية لعملائنا في كردستان العراق. نحن نضمن جودة عالية وخدمة متميزة.</p>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 data-lang="services-title">خدماتنا</h2>
+            <div class="service-cards">
+                <div class="card">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3 data-lang="service1-title">شراء البضائع الأوروبية</h3>
+                    <p data-lang="service1-text">نوفر أفضل المنتجات الأوروبية بأسعار تنافسية</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-globe"></i>
+                    <h3 data-lang="service2-title">تسويق عالمي</h3>
+                    <p data-lang="service2-text">نساعدك في الوصول إلى الأسواق العالمية</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-truck"></i>
+                    <h3 data-lang="service3-title">شحن وتوزيع</h3>
+                    <p data-lang="service3-text">خدمات شحن موثوقة وسريعة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 data-lang="testimonials-title">آراء العملاء</h2>
+            <div class="testimonial-cards">
+                <div class="testimonial">
+                    <p data-lang="testimonial1">"خدمة ممتازة ومنتجات عالية الجودة. أوصي بها بشدة."</p>
+                    <cite data-lang="client1">- أحمد محمد</cite>
+                </div>
+                <div class="testimonial">
+                    <p data-lang="testimonial2">"تجربة رائعة مع Global Zone. شحن سريع وموثوق."</p>
+                    <cite data-lang="client2">- فاطمة علي</cite>
+                </div>
+                <div class="testimonial">
+                    <p data-lang="testimonial3">"أفضل شركة للتسويق العالمي في المنطقة."</p>
+                    <cite data-lang="client3">- محمد حسن</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 data-lang="contact-title">تواصل معنا</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <h3 data-lang="contact-form-title">أرسل رسالة</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name" data-lang="name-label">الاسم</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email" data-lang="email-label">البريد الإلكتروني</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" required></textarea>
+                            <label for="message" data-lang="message-label">الرسالة</label>
+                        </div>
+                        <button type="submit" class="submit-btn" data-lang="send-message">إرسال الرسالة</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3 data-lang="contact-info-title">معلومات التواصل</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p data-lang="address">كردستان العراق</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p data-lang="phone"> +964751009510 </p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p data-lang="email">globalzone789@gmail.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="+9647510094510" class="social-link whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/glz0n/?utm_source=ig_web_button_share_sheet" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@global.zone45?is_from_webapp=1&sender_device=pc" class="social-link tiktok"><i class="fab fa-tiktok"></i></a>
+                        <a href="mailto:globalzone789@gmail.com" class="social-link email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Global Zone. جميع الحقوق محفوظة لـ sheith.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
